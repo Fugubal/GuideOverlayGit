@@ -1,0 +1,17 @@
+{
+  "greet_invite": {
+    "audio_cn": "clips/greet_cn.mp3",
+    "audio_en": "clips/greet_en.mp3",
+    "subtitle_cn": "你好！想试试飞无人机吗？坐下按摇杆开始。",
+    "subtitle_en": "Hi! Want to try flying a drone? Sit down and press the joystick to start.",
+    "duration_ms": 3500
+  },
+  "tutorial_start": {
+    "audio_cn": "clips/tutorial_cn.mp3",
+    "audio_en": "clips/tutorial_en.mp3",
+    "subtitle_cn": "左摇杆控制高度，右摇杆控制方向。慢慢来。",
+    "subtitle_en": "Left stick controls altitude, right stick controls direction. Take it slow.",
+    "duration_ms": 6000
+  }
+}
+

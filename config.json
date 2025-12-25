@@ -1,0 +1,10 @@
+{
+  "debug_enabled": true,
+  "greet_cooldown_ms": 20000,
+  "tutorial_duration_ms": 6000,
+  "subtitle_font_px": 18,
+  "subtitle_margin_px": 60,
+  "avatar_enabled": false,
+  "avatar_path": "clips/avatar.png"
+}
+
